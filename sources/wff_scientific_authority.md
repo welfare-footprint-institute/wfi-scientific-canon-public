@@ -1,8 +1,8 @@
 # WFF Scientific Authority and Amendment Rule
 
 **Status:** Active governance rule  
-**Last reviewed:** 2026-06-22  
-**Scientific authorities:** Wladimir J. Alonso and Cynthia Schuck-Paim, acting jointly
+**Last reviewed:** 2026-07-06  
+**Current scientific decision owner:** Wladimir J. Alonso
 
 ## Purpose
 
@@ -24,13 +24,13 @@ A later amendment, addendum, correction, or clarification may supplement or revi
 
 - explicitly identified as an amendment or addendum to the WFF;
 - supported by a documented scientific rationale;
-- jointly approved by Wladimir J. Alonso and Cynthia Schuck-Paim;
+- explicitly approved by Wladimir J. Alonso, as the current scientific decision owner and principal developer of the method;
 - recorded with a date, scope, affected concepts, and relationship to the primary paper;
 - incorporated into the relevant scientific publication, formal amendment record, or equivalent controlled scientific document.
 
-Neither author acting alone may unilaterally alter the foundational scientific content of the WFF.
+Consultation with co-authors, WFI colleagues, or external experts may be sought when scientifically useful, but it is not a standing prerequisite for amendment approval at the present stage of the framework's development.
 
-If Wladimir and Cynthia do not agree, the proposed change remains unresolved and must not be represented as part of the WFF.
+If explicit approval has not been given, the proposed change remains unresolved and must not be represented as part of the WFF.
 
 ### 3. Internal scientific canon repository
 
@@ -65,7 +65,7 @@ Scientific amendment asks a different question:
 
 - Should the WFF itself change?
 
-That question belongs to the higher-level scientific process described above and requires joint approval by Wladimir and Cynthia.
+That question belongs to the higher-level scientific process described above and requires explicit approval by Wladimir J. Alonso as the current scientific decision owner.
 
 ## Amendment record requirements
 
@@ -76,7 +76,8 @@ Any future formal amendment should record at minimum:
 - concepts or sections affected;
 - scientific rationale and supporting evidence;
 - whether it clarifies, supplements, corrects, or revises the primary paper;
-- explicit joint approval by Wladimir and Cynthia;
+- explicit approval by Wladimir J. Alonso;
+- any consultation undertaken and how it informed the decision, where applicable;
 - affected canon files and downstream artifacts;
 - publication or public-release status.
 
@@ -88,5 +89,5 @@ If a source, public file, tool, or contributor proposal conflicts with the prima
 2. record the conflict and its provenance;
 3. determine whether the problem is a public-mirror fidelity error, an internal canon fidelity error, a source-interpretation issue, or a genuine candidate for scientific amendment;
 4. correct fidelity errors through the appropriate repository workflow;
-5. route genuine amendment candidates to the joint scientific process;
-6. leave unresolved disagreements explicitly unresolved.
+5. route genuine amendment candidates to the controlled scientific process;
+6. leave unresolved questions explicitly unresolved until a decision is recorded.
