@@ -121,6 +121,19 @@ this, see `AI_USE.md`.
 
 ---
 
+## Research review support examples
+
+These files are support material for AI-assisted and human-assisted review of
+animal welfare research projects. They do not define WFF methodology and should
+not be treated as settled scientific canon.
+
+- Red-team and robustness-review templates:
+  [`examples/red_team_templates.md`](examples/red_team_templates.md)
+- Examples of weak and stronger research-review outputs:
+  [`examples/research_review_output_examples.md`](examples/research_review_output_examples.md)
+
+---
+
 ## Sources, citations, and source conflicts
 
 - Source registry: [`sources/source_registry.yaml`](sources/source_registry.yaml)
