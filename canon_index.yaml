@@ -444,6 +444,36 @@ entries:
       review record, not open review material, and is not part of the core
       default bundles.
 
+  - id: red_team_templates
+    path: examples/red_team_templates.md
+    title: Red-Team Templates for Animal Welfare Research Review
+    role: research_review_support
+    status: draft_support_template
+    exposure_level: public_optional
+    ai_accessible: true
+    mime_type: text/markdown
+    wff_modules: []
+    tags: [examples, research_review, red_team, robustness, templates]
+    recommended_use: >
+      Read as optional support material for animal welfare research robustness
+      review and red-team workflows. Do not treat this file as WFF methodology or
+      as settled canon.
+
+  - id: research_review_output_examples
+    path: examples/research_review_output_examples.md
+    title: Research Review Output Examples
+    role: research_review_support
+    status: draft_support_examples
+    exposure_level: public_optional
+    ai_accessible: true
+    mime_type: text/markdown
+    wff_modules: []
+    tags: [examples, research_review, output_quality, ai_review]
+    recommended_use: >
+      Read as optional support material for evaluating the quality of AI-assisted
+      animal welfare research reviews. Do not treat the examples as
+      species-specific scientific conclusions or WFF methodology.
+
 bundles:
   - id: core_orientation
     title: Core orientation
@@ -508,3 +538,10 @@ bundles:
     description: Resolved review decisions that may clarify interpretation of current canon files.
     entry_ids:
       - resolved_methodological_decisions
+
+  - id: research_review_support
+    title: Research review support
+    description: Optional draft support templates and examples for animal welfare research robustness review workflows.
+    entry_ids:
+      - red_team_templates
+      - research_review_output_examples
