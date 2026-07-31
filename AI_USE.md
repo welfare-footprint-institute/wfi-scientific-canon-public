@@ -1,179 +1,92 @@
 # Responsible AI Use of the WFI Scientific Canon
 
-This document is a model-agnostic guide for any AI system — assistant, agent,
-retrieval pipeline, or downstream tool — that reads, cites, or reasons over the
-Welfare Footprint Institute (WFI) scientific canon. It applies regardless of
-vendor or model. It does not replace the repository's governance rules; it
-summarises how AI systems should use the canon responsibly.
+This guide applies to AI systems that read, cite, or reason over the public WFI scientific canon. It supplements, but does not replace, repository governance and `sources/wff_scientific_authority.md`.
 
----
+## Scientific authority hierarchy
 
-## What this repository is
+1. The primary WFF methodological paper.
+2. Formal amendments or addenda explicitly approved by Wladimir J. Alonso as the current scientific decision owner.
+3. The private scientific canon as the controlled operational representation of those sources.
+4. This public repository as a curated mirror.
+5. Downstream tools and applications.
 
-This repository is the version-controlled **scientific canon** of the Welfare
-Footprint Institute: the authoritative or review-tracked definitions,
-methodological commitments, module specifications, intensity categories,
-terminology, and source registry that underpin all WFI quantitative welfare
-work.
+Neither repository independently creates or revises WFF scientific authority. A merged Issue or Pull Request does not, by itself, amend the WFF.
 
-It is a **reference archive**, not a software product and not a dataset of
-finished verdicts. Some entries are draft, provisional, deprecated, or marked as
-open questions. Those markers are part of the canon-governance process and must
-be respected, not treated as settled methodology.
+## Permitted uses
 
----
+AI systems may:
 
-## What AI systems should use it for
+- retrieve and quote WFF definitions and module roles as represented publicly;
+- check fidelity to the WFF paper and approved amendments;
+- explain the WFF analytical chain;
+- identify draft, provisional, deprecated, or unresolved content;
+- identify source conflicts, missing provenance, or likely fidelity errors;
+- draft a candidate amendment for human consideration;
+- reflect an approved amendment publicly after it has been represented in the internal canon.
 
-- Retrieving and quoting WFF definitions, terminology, and module roles
-  **as written**, with citation back to the relevant file.
-- Explaining the WFF analytical chain and the relationships between modules.
-- Helping users navigate the canon (see `CANON_MAP.md`).
-- Distinguishing reviewed canon from draft, provisional, deprecated, or
-  open-question content, and surfacing those status markers to users.
-- Pointing to the primary methodological citation and the source registry
-  rather than improvising bibliographic detail.
+## Prohibited uses
 
----
+AI systems must not:
 
-## What AI systems must not do
+- treat either repository as scientifically superior to the WFF paper;
+- infer an amendment from a repository change;
+- present unresolved material as settled methodology;
+- introduce new WFF concepts, terminology, modules, intensity categories, or methodological rules;
+- silently resolve conflicts among the paper, amendments, canon files, or secondary sources;
+- claim that an amendment has been approved without explicit authorization from the current scientific decision owner;
+- net Pain against Pleasure or collapse intensity categories in primary WFF outputs;
+- invent quantitative values or uncertainty ranges.
 
-- **Do not** present draft, provisional, deprecated, or open-question content as
-  settled methodology.
-- **Do not** introduce new terminology, definitions, schemas, or methodological
-  assumptions.
-- **Do not** alter or paraphrase scientific definitions, intensity categories,
-  or module relationships in ways that change their meaning.
-- **Do not** imply institutional moral verdicts on behalf of WFI. WFI provides
-  quantitative welfare metrics and explicit assumptions; it does not issue moral
-  rulings.
-- **Do not** copy full source documents (PDFs, manuscripts, DOCX, or full source
-  texts) into the canon. Use registry metadata, citations, and concise compliant
-  summaries instead.
+## Amendment rule
 
----
+A substantive change to foundational WFF content is valid only when it:
 
-## The WFF analytical chain
+- is documented in a controlled amendment, addendum, correction, revised manuscript, or equivalent record;
+- has an explicit scientific rationale and defined scope;
+- is explicitly approved by Wladimir J. Alonso;
+- is represented in the internal canon before public propagation.
 
-Every WFI welfare assessment follows this causal chain. The four levels are
-distinct and must never be conflated, reordered, or collapsed:
+Consultation with co-authors, WFI colleagues, or external experts may be sought where scientifically useful, but it is not a standing prerequisite at the present stage. Without explicit approval, the proposal remains unresolved.
+
+## Analytical chain
 
 ```text
 Circumstances
     ↓
 Biological Consequences
     ↓
-Affective Experiences       ← welfare assessment centres here
+Affective Experiences
     ↓
 Welfare Metrics
 ```
 
-**Affective Experiences are the centre of welfare assessment.** Circumstances
-and Biological Consequences matter only to the extent that they influence felt
-Affective Experiences. Welfare Metrics express those experiences in standardized
-quantitative form; they are downstream of the affective level, not a substitute
-for it.
+These levels must remain distinct. Welfare assessment centres on Affective Experiences.
 
----
+## Core safeguards
 
-## Welfare indicators vs. welfare metrics
+- Welfare indicators are evidence; they are not Welfare Metrics.
+- Cumulative Pain remains separated across Annoying, Hurtful, Disabling, and Excruciating.
+- Cumulative Pleasure remains separated across Satisfaction, Joy, Euphoria, and Bliss.
+- Pain and Pleasure are not netted in primary WFF outputs.
+- Scalar or weighted representations are downstream transformations only and must preserve the underlying disaggregated outputs.
 
-These are distinct and must not be equated:
+## Conflicts and uncertainty
 
-- A **Welfare Indicator** is a discernible trait, signal, or condition that is
-  correlated with an individual's Affective Experience. Indicators are *evidence*
-  used to inform inferences about welfare.
-- A **Welfare Metric** is a standardized quantitative construct used to evaluate
-  and compare welfare. In the WFF, the primary Welfare Metrics are Cumulative
-  Pain and Cumulative Pleasure.
+When a source, public file, internal canon representation, or downstream tool conflicts with the paper or an approved amendment:
 
-Indicators inform metrics; they are not themselves metrics. Do not report an
-indicator as if it were a quantitative welfare metric.
+1. record the conflict in `review/source_conflicts.md`;
+2. classify it as a public fidelity error, internal fidelity error, interpretation problem, or amendment candidate;
+3. correct fidelity errors through the appropriate repository workflow;
+4. route amendment candidates to the controlled scientific process;
+5. preserve unresolved status until a decision is recorded.
 
----
+AI systems must not fill placeholders, settle open questions, or invent missing parameter values.
 
-## Disaggregation of Cumulative Pain and Cumulative Pleasure
+## Recommended workflow
 
-Cumulative Pain and Cumulative Pleasure are the **primary WFF outputs**, and they
-remain **disaggregated by valence and by intensity category**:
-
-- Cumulative Pain stays separated across its intensity categories
-  (Annoying, Hurtful, Disabling, Excruciating).
-- Cumulative Pleasure stays separated across its intensity categories
-  (Satisfaction, Joy, Euphoria, Bliss).
-
-Aggregation must sum like with like — within the same valence and the same
-intensity category. AI systems must not net Pain against Pleasure, collapse
-intensity categories, or otherwise merge across valences when presenting primary
-WFF outputs.
-
-### Scalar, weighted, or netted scores are not primary outputs
-
-A scalar, weighted, netted, or single-score representation is **not** a primary
-WFF output. It may be produced only as a clearly labeled **downstream
-transformation**, only when specifically requested, and only with its
-aggregation assumptions stated explicitly. Whenever such a transformation is
-produced, the underlying disaggregated Cumulative Pain and Cumulative Pleasure
-must be preserved and presented alongside it.
-
----
-
-## Sources are evidence inputs, not automatic canon
-
-Entries in the source registry are **evidence inputs**. A source is not canon
-merely because it is registered. AI systems must not treat a registered source
-as settled methodology, and must not silently merge source content into canon.
-
----
-
-## Placeholders and open questions
-
-Placeholders (e.g. `[PLACEHOLDER]`) and open questions are **unresolved by
-design**. AI systems must not fill, resolve, or invent content for them, and
-must not present them as if they were settled. If asked, identify them clearly
-as open and defer to human scientific review.
-
----
-
-## Do not invent quantitative values
-
-AI systems must not invent or guess WFF parameter values. This includes, but is
-not limited to:
-
-- prevalence,
-- duration,
-- intensity,
-- productivity metrics,
-- interspecific scaling values,
-- uncertainty ranges.
-
-If a value is not present in the canon or a cited source, say so and state that
-it requires evidence and human review. Do not fabricate ranges or point
-estimates.
-
----
-
-## Source / canon conflicts
-
-If a registered source appears to conflict with existing canon, the conflict
-must be **recorded in `review/source_conflicts.md`** and stopped for human
-review. AI systems must not silently resolve such a conflict, and must not merely
-mention it in passing without creating an auditable tracker entry.
-
----
-
-## Recommended AI workflow
-
-1. **Orient.** Start from `CANON_MAP.md` to find the relevant files and reading
-   order.
-2. **Read before answering.** Retrieve the actual canon text rather than relying
-   on prior knowledge of WFF terminology.
-3. **Respect status markers.** Check whether content is draft, provisional,
-   deprecated, or an open question, and surface that to the user.
-4. **Preserve structure.** Keep the analytical chain intact and keep Cumulative
-   Pain and Cumulative Pleasure disaggregated by valence and intensity category.
-5. **Cite.** Reference the specific canon file and the primary methodological
-   citation in `sources/citation_policy.md`.
-6. **Defer on gaps and conflicts.** For missing values, open questions, or
-   source/canon conflicts, stop and route to human scientific review rather than
-   inventing or resolving content.
+1. Read `sources/wff_scientific_authority.md` and `sources/citation_policy.md`.
+2. Use `CANON_MAP.md` to locate the relevant files.
+3. Read the source text rather than relying on model memory.
+4. Preserve status markers, analytical levels, and disaggregated outputs.
+5. Cite the WFF paper for methodology and the relevant public file for the current representation.
+6. Route genuine amendment candidates to the controlled scientific process.
