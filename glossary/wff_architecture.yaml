@@ -1,0 +1,209 @@
+schema_version: "0.1"
+status: draft_for_scientific_review
+review_status: pending_formal_wfi_scientific_review
+last_updated: "2026-08-03"
+authority_note: >
+  Machine-readable companion to canon/analytical_architecture.md. Human-readable
+  Canon prose and resolved methodological decisions remain authoritative.
+
+terms:
+  wff_analytical_architecture:
+    label: WFF Analytical Architecture
+    definition: >
+      The complete modular, branching, and convergent structure of the Welfare
+      Footprint Framework. It defines and bounds the animals, Systems,
+      Life-Fates, Life-Phases, populations, Analytical Boundaries, and candidate
+      reference denominators under assessment; maps Biological Consequences and
+      candidate Affective Experiences; quantifies those experiences; estimates
+      their distribution across occurrences and populations; performs
+      Life-Fate Accounting and reference-denominator calculations; and expresses
+      Cumulative Pain and Cumulative Pleasure with explicit scope, assumptions,
+      uncertainty, provenance, and Traceability.
+    canonical_document: canon/analytical_architecture.md
+
+  causal_affective_cascade:
+    label: Causal-Affective Cascade
+    definition: >
+      The causal and evidential decomposition Circumstances → Biological
+      Consequences → Affective Experiences. It distinguishes what animals
+      encounter, the organism-level physical, physiological, neurological,
+      perceptual, or cognitive changes or states that result, and the
+      consciously felt experiences that welfare assessment centres on. It is an
+      indispensable component of the WFF but is not the complete WFF Analytical
+      Architecture.
+    nodes:
+      - circumstances
+      - biological_consequences
+      - affective_experiences
+    canonical_document: canon/analytical_architecture.md
+
+  affective_quantification_transformation:
+    label: Affective Quantification transformation
+    definition: >
+      The measurement transformation by which an inferred Affective Experience
+      is decomposed into temporal segments, assigned duration ranges and
+      probability distributions across valence-specific intensity categories,
+      and converted into category-specific estimates of episode-level time.
+      It is not another biological causal effect.
+    conceptual_formula: >
+      Time in category k [Episode] = sum over temporal segments j of
+      (segment duration j × probability of category k in segment j).
+    prohibition: >
+      The intensity category itself is not assigned a numerical weight in a
+      primary WFF output.
+    canonical_document: canon/analytical_architecture.md
+
+architecture:
+  type: modular_branching_and_convergent
+  pedagogical_order:
+    - I
+    - II
+    - III
+    - IV
+    - V
+    - VI
+  optional_module:
+    - Ψ
+  interpretation_note: >
+    Numerical order is useful for reading and teaching but does not imply one
+    strictly linear dependency pipeline.
+
+principal_dependencies:
+  - from: I
+    to: II
+    relation: supplies_circumstances_and_species_specific_needs
+    carries:
+      - Species
+      - Production System
+      - Life-Fates
+      - Life-Phases
+      - Circumstances
+      - Species-Specific Needs
+
+  - from: I
+    to: IV
+    relation: supplies_population_and_scope_definitions
+    carries:
+      - Target Population
+      - Life-Fate
+      - Life-Phase
+      - geography
+      - timeframe
+      - Analytical Boundaries
+
+  - from: I
+    to: V
+    relation: supplies_accounting_and_denominator_inputs
+    carries:
+      - population accounting
+      - mortality and losses
+      - Productivity Metrics
+      - candidate reference denominators
+      - Analytical Boundaries
+
+  - from: II
+    to: III
+    relation: supplies_affective_quantification_candidates
+    carries:
+      - Biological Consequences
+      - candidate Affective Experiences
+      - valence pathways
+      - pathway classifications
+
+  - from: II
+    to: IV
+    relation: supplies_epidemiological_review_candidates
+    carries:
+      - Biological Consequences
+      - candidate Affective Experiences
+      - continuous episodic recurrent or mixed characterization
+
+  - from: III
+    to: V
+    relation: supplies_episode_level_metrics
+    carries:
+      - Cumulative Pain [Episode]
+      - Cumulative Pleasure [Episode]
+      - intensity-category disaggregation
+      - duration ranges
+      - probability distributions
+      - uncertainty
+
+  - from: IV
+    to: V
+    relation: supplies_population_distribution_parameters
+    carries:
+      - Prevalence
+      - Occurrence
+      - Affective Episode Rate
+      - population denominators
+      - timeframes
+      - representativeness
+      - uncertainty
+
+  - from: V
+    to: VI
+    relation: supplies_species_internal_welfare_footprint_estimates
+    carries:
+      - disaggregated Cumulative Pain
+      - disaggregated Cumulative Pleasure
+      - reference denominator
+      - uncertainty
+      - contribution breakdowns
+
+  - from: Ψ
+    to: VI
+    relation: supplies_optional_interspecific_assumption_sets
+    carries:
+      - affective-capacity scenarios
+      - intensity-ceiling assumptions
+      - human-anchored reference mappings
+      - subjective-time assumptions
+      - confidence and sensitivity ranges
+
+partial_parallelism:
+  modules:
+    - III
+    - IV
+  description: >
+    Modules III and IV answer different questions and may proceed partly in
+    parallel from Module II outputs. Coordination may be required to align
+    episode definitions, but Module IV does not require Module III intensity or
+    duration estimates before epidemiological review begins.
+
+convergence:
+  module: V
+  inputs_from:
+    - I
+    - III
+    - IV
+  description: >
+    Module V integrates Module I accounting and denominator inputs, Module III
+    episode-level metrics, and Module IV population-distribution parameters.
+
+cross_cutting_requirements:
+  - evidence
+  - uncertainty_and_variation
+  - Plausible Scenarios
+  - Sensitivity Analysis
+  - provenance
+  - review_and_version_status
+  - Traceability
+
+required_distinctions:
+  - Circumstances are not Biological Consequences.
+  - Biological Consequences are not Affective Experiences.
+  - Welfare Indicators are not Welfare Metrics.
+  - Biological causation is not Welfare Metric construction.
+  - Module III intensity-category probability is not Module IV Prevalence.
+  - Episode-level impact is not population burden.
+  - Population accounting is not Productivity Metrics.
+  - Cumulative Pain and Cumulative Pleasure are separate primary outputs.
+  - Intensity categories remain disaggregated in primary outputs.
+  - Module Ψ assumptions are optional, explicit, provisional, and expressed in Module VI.
+
+feedback_note: >
+  The Causal-Affective Cascade is an analytical decomposition, not an exhaustive
+  acyclic model of animal biology. Prior Affective Experiences may alter
+  behaviour, physiology, future Circumstances, and later Biological
+  Consequences when those feedbacks are material to the assessment.

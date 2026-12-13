@@ -8,19 +8,31 @@
 
 ## Purpose
 
-Document the Zootechnical Description of the assessment scope by mapping the
+Define the object and Analytical Boundaries of the assessment by mapping the
 target animal population into the organizing levels required by Module I:
 **Species**, **Production System**, **Life-Fates**, **Life-Phases**, and the
 **Circumstances** present within each Life-Phase.
 
-Module I produces the structured description of the living conditions and
-processes that form the causal starting point of the WFF chain:
+Module I is not merely a list of Circumstances waiting to enter a linear chain.
+It performs the framework's **define and bound** function: specifying whose
+lives, which trajectories, which processes, which periods, which populations,
+and which candidate reference denominators are under assessment.
 
-`Circumstances → Biological Consequences → Affective Experiences → Welfare Metrics`
+Within the Causal-Affective Cascade, Module I supplies Circumstances and
+Species-Specific Needs to Module II:
+
+`Circumstances → Biological Consequences → Affective Experiences`
 
 It does not itself estimate Biological Consequences, Affective Experiences, or
-welfare outcomes; it defines the system context and Circumstances that
-Module II evaluates.
+Welfare Metrics. In the broader WFF Analytical Architecture, however, its
+outputs also support:
+
+- Module IV, through Target Population, Life-Fate, Life-Phase, geography, and
+  timeframe definitions; and
+- Module V, through population accounting, mortality and losses, Productivity
+  Metrics, candidate denominators, and Analytical Boundaries.
+
+See `canon/analytical_architecture.md`.
 
 ---
 
@@ -55,14 +67,14 @@ not be treated as merely one Circumstance among others.
 
 ### 3. Life-Fates
 
-Canonical WFF entity. **Module I role:** separates groups of individuals
-with meaningfully different life trajectories, exposures, roles, or
-endpoints. Examples may include: market animals, breeding females, breeding
-males, culled animals (e.g., day-old males), animals dying before slaughter,
-replacement animals, or ancillary species involved in the production chain.
+Canonical WFF entity. **Module I role:** separates groups of individuals with
+meaningfully different life trajectories, exposures, roles, or endpoints.
+Examples may include: market animals, breeding females, breeding males, culled
+animals (e.g., day-old males), animals dying before slaughter, replacement
+animals, or ancillary species involved in the production chain.
 
-Life-Fates within the same Production System should be assessed separately
-when their Circumstances, Life-Phases, Biological Consequences, or Affective
+Life-Fates within the same Production System should be assessed separately when
+their Circumstances, Life-Phases, Biological Consequences, or Affective
 Experiences differ in welfare-relevant ways.
 
 Life-Fates are pragmatic analytical partitions, not exhaustive taxonomies of
@@ -75,12 +87,12 @@ silently omitted.
 
 ### 4. Life-Phases
 
-Canonical WFF entity. **Module I role:** temporal organization of
-Circumstances within each Life-Fate. Examples include: hatching, suckling,
-early rearing, grow-out, breeding cycle, transport, lairage, slaughter, or
-other system-specific phases. Life-Phases are defined separately for each
-Life-Fate and provide the temporal structure for documenting Circumstances
-and identifying Biological Consequences.
+Canonical WFF entity. **Module I role:** temporal organization of Circumstances
+within each Life-Fate. Examples include: hatching, suckling, early rearing,
+grow-out, breeding cycle, transport, lairage, slaughter, or other system-
+specific phases. Life-Phases are defined separately for each Life-Fate and
+provide the temporal structure for documenting Circumstances and identifying
+Biological Consequences.
 
 ### 5. Circumstances
 
@@ -129,40 +141,49 @@ response, or exposure:
 ## Outputs
 
 A structured Zootechnical Description of the target population and system,
-formatted for use as input to Module II (Veterinary Inventory). Outputs should
-specify:
+formatted for use across the later WFF modules. Outputs should specify:
 
-- Species and relevant biological attributes (breed, sex, production class, etc.)
+- Species and relevant biological attributes (breed, sex, production class,
+  etc.)
 - Production System or scenario assessed
 - Life-Fates included and any explicitly excluded from the assessment
 - Life-Phases defined for each Life-Fate
 - Circumstances documented within each Life-Phase (distinguishing External and
   Internal Circumstances)
 - Species-Specific Needs relevant to interpreting those Circumstances
-- **Population accounting** for each Life-Fate: the numbers or proportions
-  of animals represented and, where needed, the numbers or fractions moving
+- **Population accounting** for each Life-Fate: the numbers or proportions of
+  animals represented and, where needed, the numbers or fractions moving
   through Life-Phases. Residual animals or pathways not represented by the
   current Life-Fate partition should be recorded explicitly — with estimated
   percentage or count where available, or marked as unknown for later
   refinement. Population accounting supports construction of the cumulative
   welfare-burden numerator.
-- **Productivity Metrics**: commercial output-denominator candidates for
-  later Module V standardisation, such as eggs per year, kg liveweight sold,
-  kg carcass, kg edible meat, kg retail cuts, litres milk, or kg processed
-  product where processing is inside the analytical boundary. Module I records
+- **Productivity Metrics**: commercial output-denominator candidates for later
+  Module V standardisation, such as eggs per year, kg liveweight sold, kg
+  carcass, kg edible meat, kg retail cuts, litres milk, or kg processed product
+  where processing is inside the analytical boundary. Module I records
   candidate denominators; Module V determines allocation rules and performs
   standardisation.
 - Geographical, temporal, and system boundaries of the assessment
-- Which descriptions are well-documented, estimated, assumed, or variable across
-  the system
+- Which descriptions are well-documented, estimated, assumed, or variable
+  across the system
 - Data sources and dates of information
+
+The outputs have several distinct downstream uses:
+
+- Circumstances and Species-Specific Needs support Module II;
+- population, Life-Fate, Life-Phase, geography, and timeframe definitions
+  support Module IV; and
+- population accounting, mortality and losses, Productivity Metrics, candidate
+  denominators, and Analytical Boundaries support Module V.
 
 ---
 
 ## Required distinctions
 
-- **Circumstances ≠ Biological Consequences.** Module I stops at Circumstances.
-  Do not carry biological outcomes or welfare inferences into this module.
+- **Circumstances ≠ Biological Consequences.** Module I stops at
+  Circumstances. Do not carry biological outcomes or welfare inferences into
+  this module.
 - **Production System ≠ a Circumstance.** The Production System is the
   organizing context within which Life-Fates, Life-Phases, and Circumstances
   are described. It is not a Circumstance item within External Circumstances.
@@ -179,6 +200,9 @@ specify:
   or reported from what is inferred or assumed.
 - **System-level vs. individual-level.** Clearly specify the level of
   description.
+- **Causal starting point ≠ complete architectural role.** Circumstances begin
+  the Causal-Affective Cascade, but Module I also defines the object of
+  measurement and supplies population and denominator inputs to later modules.
 
 ---
 
@@ -197,6 +221,8 @@ specify:
 - Over-specifying conditions for which reliable data do not exist.
 - Using industry marketing categories as if they were standardised welfare
   descriptors.
+- Treating Module I as only the first box in a linear causal pipeline and losing
+  its boundary, population-accounting, and denominator functions.
 
 ---
 

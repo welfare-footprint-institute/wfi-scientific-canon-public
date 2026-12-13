@@ -9,20 +9,26 @@ Last reviewed: [PLACEHOLDER]
 
 ---
 
-## Failure Mode 1: Chain conflation
+## Failure Mode 1: Conflating causal levels and measurement
 
-**Description:** Collapsing two levels of the WFF chain into one — most commonly
-treating a Biological Consequence as if it were an Affective Experience.
+**Description:** Conflating Circumstances, Biological Consequences, and Affective
+Experiences within the Causal-Affective Cascade, or treating a biological
+observation as a Welfare Metric without the intervening affective inference
+and quantification.
 
-**Example:** Reporting a footpad lesion score as a welfare metric without
-bridging from the biological observation to the affective experience
-(pain intensity, duration) it produces.
+**Example:** Reporting a footpad lesion score as a Welfare Metric without
+inferring the associated Affective Experience and estimating its intensity
+and duration.
 
-**Why it matters:** The welfare-relevant quantity is the affective experience.
-Stopping at the biological level systematically understates welfare impact for
-conditions with high affective intensity.
+**Why it matters:** A lesion and its clinical grading provide evidence about a
+Biological Consequence; they are not themselves category-specific estimates of
+time in Pain. Welfare Metrics are measurement constructs, not another
+biological effect downstream of Affective Experiences.
 
-**Module boundary:** Belongs in Module II → Module III transition.
+**Module boundary:** Module II identifies candidate Affective Experiences;
+Module III produces episode-level Cumulative Pain or Cumulative Pleasure;
+Modules IV and V provide population and accounting inputs. None of these
+measurement operations adds a fourth level to the causal cascade.
 
 ---
 

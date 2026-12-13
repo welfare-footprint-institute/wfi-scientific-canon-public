@@ -47,12 +47,20 @@ terms:
       the intensity, duration, and population-level distribution of animals'
       negative and positive Affective Experiences across six core analytical
       modules (I–VI) and one optional interspecific module (Ψ). Preserves
-      the causal chain: Circumstances → Biological Consequences →
-      Affective Experiences → Welfare Metrics.
+      the Causal-Affective Cascade: Circumstances → Biological Consequences →
+      Affective Experiences. Module III quantifies episodes; Module IV
+      provides epidemiological parameters; Module V combines these with
+      Module I accounting and reference-denominator inputs; Module VI
+      governs expression. The complete framework has a branching and
+      convergent analytical architecture.
     source_ids:
       - wff-methodological-foundations-2025
       - wfi-technical-definitions
-    notes: null
+    notes: >
+      The cascade is not the entire WFF Analytical Architecture. The
+      transition from Affective Experiences to Welfare Metrics is
+      measurement and accounting, not another biological causal step.
+      See canon/analytical_architecture.md and glossary/wff_architecture.yaml.
 
   - id: welfare_footprint
     term: Welfare Footprint
@@ -278,7 +286,7 @@ terms:
       - wfi-positive-welfare-2024
     notes: >
       See canon/intensity_categories_pain.md and
-      canon/intensity_categories_pleasure.md for operational definitions.
+      canon/intensity_categories_pleasure.md for operational descriptions.
 
   - id: duration
     term: Duration
@@ -435,9 +443,9 @@ terms:
     module: module-I
     definition: >
       A spatiotemporal process diagram conveying a time-ordered description
-      of typical life stages, production phases, and welfare-relevant
-      Circumstances experienced by a Life-Fate within a System or Production
-      System. Spatial components are represented, where possible, in
+      of the typical Life-Phases and welfare-relevant Circumstances
+      experienced by a Life-Fate within a System or Production System.
+      Spatial components are represented, where possible, in
       realistic proportion to real-life conditions, arranged along a
       horizontal time axis representing the passage of time.
     source_ids:
@@ -726,11 +734,14 @@ terms:
     status: active
     module: module-III
     definition: >
-      The estimated degree of unpleasantness, aversiveness, disruption, or
-      attention capture experienced by an individual at a given point or
-      time segment within a negative Affective Experience. A hypothesis about
-      subjective severity, informed by behavioral, physiological, neurological,
-      pharmacological, anatomical, evolutionary, and other relevant evidence.
+      The felt strength of the negative experience to the animal at a given
+      point or time segment within a negative Affective Experience. Not
+      directly observable; always inferred, with each intensity category
+      a hypothesis about it. Disruption,
+      attention capture, and behavioral, physiological, neurological,
+      pharmacological, anatomical, evolutionary, and other relevant
+      indicators are evidence for it, not part of its definition. See
+      canon/terminology.md.
     source_ids:
       - wfi-technical-definitions
       - wfi-pain-intensities
@@ -763,9 +774,9 @@ terms:
     status: active
     module: module-III
     definition: >
-      The total estimated time an individual or population spends in negative
-      Affective States of varying intensities over a period of interest.
-      Calculated by estimating the duration of each time segment, assigning
+      The estimated time an individual or population spends in negative
+      Affective States in each Pain Intensity category over a period of
+      interest. Calculated by estimating the duration of each time segment, assigning
       probabilities or estimates to each Pain Intensity category, and summing
       time within each category across segments. Maintained as a disaggregated
       metric: time in Annoying, Hurtful, Disabling, and Excruciating is
@@ -775,8 +786,9 @@ terms:
       - wff-methodological-foundations-2025
     notes: >
       Aggregation rule: sum like with like. Do not collapse, weight, or
-      create equivalences between intensity categories unless an additional
-      analytical layer explicitly applies such assumptions.
+      create equivalences between intensity categories. Any such step is an
+      external downstream transformation, not a primary WFF output, and must
+      be clearly labelled as such, with its assumptions stated explicitly.
 
   - id: pleasure
     term: Pleasure
@@ -794,19 +806,22 @@ terms:
     notes: >
       Pain and Pleasure are not assumed to sit on a simple common scale and
       are not automatically netted. Any aggregation or trade-off would
-      require explicit additional assumptions and is not part of the
-      baseline metric.
+      require explicit additional assumptions; it is an external downstream
+      transformation, not a primary WFF output, and must be clearly labelled
+      as such.
 
   - id: pleasure_intensity
     term: Pleasure Intensity
     status: active
     module: module-III
     definition: >
-      The estimated degree of pleasantness, reward, engagement, or attention
-      capture experienced by an individual at a given point or time segment
-      within a positive Affective Experience. Categories are defined primarily
-      by degree of engagement and the extent to which the experience occupies
-      attention or motivates continued interaction.
+      The felt strength of the positive experience to the animal at a given
+      point or time segment within a positive Affective Experience. Inferred
+      as for Pain Intensity; engagement and attention occupation are the
+      main evidence for it, not part of its definition. Engagement and
+      motivation to continue show wanting, which tracks how good it feels
+      only imperfectly, so evidence of liking is also needed.
+      See canon/terminology.md.
     source_ids:
       - wfi-technical-definitions
       - wfi-positive-welfare-2024
@@ -836,8 +851,8 @@ terms:
     status: active
     module: module-III
     definition: >
-      The total estimated time an individual or population spends in
-      positive Affective States of varying intensities over a period of
+      The estimated time an individual or population spends in positive
+      Affective States in each Pleasure Intensity category over a period of
       interest. Calculated analogously to Cumulative Pain. Maintained as a
       disaggregated metric: time in Satisfaction, Joy, Euphoria, and Bliss
       is reported separately.

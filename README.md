@@ -39,32 +39,68 @@ repository, which has its own development history and scientific review
 workflow. This mirror may lag behind internal development and should be treated
 as the current public teaching and reference snapshot of the canon.
 
+**Curated export (December 2026).** This repository was last updated in
+December 2026 as a curated public export of the internal canon. It is not an
+exact copy of any single internal version: selected items still under
+scientific review are not yet included, and internal working files are
+omitted.
+
 ---
 
-## The WFF Chain
+## WFF Analytical Architecture
 
-All WFI welfare assessments follow this causal chain:
+The Welfare Footprint Framework is a modular quantitative framework. It defines
+whose lives and which processes are being assessed; maps the Biological
+Consequences and Affective Experiences involved; quantifies those experiences;
+estimates how they are distributed across animals, occurrences, populations,
+and Life-Fates; accounts for them relative to explicit reference denominators;
+and expresses Cumulative Pain and Cumulative Pleasure with transparent scope,
+uncertainty, assumptions, provenance, and Traceability.
 
-```
+The six core modules are presented in a logical numerical order, but their
+information dependencies are branching and convergent rather than a single
+linear conveyor belt. Module I supplies system, population, Life-Fate,
+Life-Phase, boundary, and denominator information to multiple later modules;
+Modules III and IV may proceed partly in parallel; and Modules I, III, and IV
+converge in Module V. Optional Module Ψ supplies explicit interspecific
+assumption sets for expression in Module VI.
+
+See [`canon/analytical_architecture.md`](canon/analytical_architecture.md) for
+the complete architecture clarification.
+
+### Causal-Affective Cascade
+
+Within the broader architecture, the WFF preserves this indispensable causal
+and evidential decomposition:
+
+```text
 Circumstances
     ↓
 Biological Consequences
     ↓
 Affective Experiences
-    ↓
-Welfare Metrics
 ```
 
-These four levels are **distinct and must not be conflated**.
-Welfare assessment centres on **Affective Experiences**.
+These three levels are **distinct and must not be conflated**. Welfare
+assessment centres on **Affective Experiences**.
+
+The transition from an Affective Experience to a Welfare Metric is not another
+biological causal effect. It is an Affective Quantification and accounting
+operation that uses temporal segmentation, duration ranges, probability
+distributions across intensity categories, epidemiological parameters,
+Life-Fate Accounting, and explicit denominators to construct disaggregated
+Cumulative Pain and Cumulative Pleasure estimates.
+
+Do not use the Causal-Affective Cascade as a synonym for the complete WFF
+Analytical Architecture.
 
 ---
 
 ## Repository Structure
 
-```
+```text
 wfi-scientific-canon-public/
-├── canon/          Core principles, terminology, intensity scales, evidence standards
+├── canon/          Core principles, architecture, terminology, intensity scales, evidence standards
 ├── modules/        WFF module specifications (I–VI + Ψ)
 ├── sources/        Source registry and citation policy
 ├── glossary/       Term definitions, deprecated terms, change log

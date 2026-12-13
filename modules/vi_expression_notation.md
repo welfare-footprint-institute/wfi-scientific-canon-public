@@ -70,6 +70,21 @@ scenario-based, and clearly separated from species-internal WFF estimates.
 - **Disaggregation format** — Module VI scaffolding requirement. Required
   disaggregation by valence, intensity category, Affective Experience,
   Biological Consequence, Life-Phase, Life-Fate, and Production System.
+- **Selected-category duration summary notation** — Module VI scaffolding
+  entity. A descriptive expression that totals the chronological duration
+  spent in any explicitly stated subset of mutually exclusive intensity
+  categories. It is not an intensity-weighted welfare quantity, does not imply
+  equivalence among the included categories, is not the complete Cumulative
+  Pain or Cumulative Pleasure metric, and must remain paired with the
+  category-specific values.
+- **Canonical capitalization convention** — Module VI expression rule. Terms
+  with formally defined WFF meanings are capitalized when used in those
+  technical senses. This includes, among others, Pain and Pleasure as umbrella
+  terms for negative and positive Affective Experiences; Circumstances;
+  Biological Consequences; Affective Experiences and Affective States;
+  Welfare Metrics; Production Systems; Life-Fates; Life-Phases; and the named
+  Pain and Pleasure intensity categories. Lowercase is retained when the same
+  words are used in their ordinary, non-technical senses.
 - **Uncertainty representation conventions** — Module VI scaffolding
   entity. Ranges, probability distributions, confidence or credibility
   intervals, scenario-specific outputs, graphical uncertainty bars, and
@@ -156,6 +171,32 @@ assumption-free or as resolved welfare equivalences.
   category. Any scalar transformation, netting, weighting, or value-weighted
   welfare score is an external downstream transformation, not a primary WFF
   output, and must not be presented as one.
+- **Complete metric vs. selected-category duration summary.** Unqualified
+  `Cumulative Pain` denotes the complete disaggregated metric across the Pain
+  intensity categories. A descriptive total restricted to selected categories
+  must name them explicitly and use duration language, for example `Total time
+  in Hurtful, Disabling, or Excruciating Pain`. It must not be labelled simply
+  `Cumulative Pain` or presented as a new primary WFF metric.
+- **A selected-category total is not an equivalence claim.** Adding time across
+  non-overlapping categories answers only how long the individual or population
+  was estimated to be in any state within the stated set. It does not imply that
+  one hour of Hurtful, Disabling, and Excruciating Pain has equal welfare
+  significance, and it must not be used by itself to rank or equate scenarios
+  with different category-specific profiles.
+- **The disaggregated vector remains primary.** Whenever a selected-category
+  duration is shown, the included category-specific values must be shown
+  alongside it or remain directly accessible. If a decision rule, comparison,
+  or downstream model treats categories jointly, the additional weighting or
+  aggregation assumptions must be stated explicitly and tested separately from
+  the primary WFF results.
+- **Technical terms vs. ordinary-language uses.** Capitalization signals that a
+  term is being used according to its formal WFF definition. For example,
+  `Pain` denotes the WFF umbrella construct covering negative Affective
+  Experiences, whereas lowercase `pain` may be used when referring to pain in
+  its ordinary or discipline-specific sense. The same distinction applies to
+  `Pleasure`, `Circumstances`, `Biological Consequences`, `Affective
+  Experiences`, `Life-Fates`, `Life-Phases`, intensity-category names, and
+  other defined WFF terms.
 - **Species-internal estimates vs. interspecific expressions.** Species-
   internal estimates are the default. Interspecific expressions require an
   explicit Module Ψ scenario.
@@ -217,6 +258,20 @@ and declared assumptions.
 - Reporting estimates without Scope Qualifiers.
 - Comparing estimates with different Analytical Boundaries as if directly
   commensurable.
+- Labelling an estimate based on only a subset of Pain or Pleasure intensity
+  categories as the unqualified `Cumulative Pain` or `Cumulative Pleasure`
+  metric.
+- Presenting a selected-category duration as an intensity-weighted welfare
+  quantity, or implying that equal time in different intensity categories is
+  welfare-equivalent.
+- Using a label such as `Intense Cumulative Pain` as though it were a primary
+  WFF metric rather than descriptive shorthand requiring the categories to be
+  named.
+- Comparing or ranking scenarios from a selected-category total alone while
+  concealing different category-specific profiles.
+- Using lowercase for formally defined WFF terms in their technical sense, or
+  capitalization in ways that obscure whether the canonical or ordinary
+  meaning is intended.
 - Treating species-internal categories as automatically comparable across
   species.
 - Presenting interspecific assumptions as settled scientific facts.
