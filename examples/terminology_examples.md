@@ -1,7 +1,7 @@
 # Terminology Examples
 
 This file illustrates correct and incorrect use of WFF terminology,
-particularly around the WFF chain, module names, and deprecated terms.
+particularly the Causal-Affective Cascade, analytical modules, and deprecated terms.
 
 Status: skeleton — examples to be expanded following scientific review
 Last reviewed: [PLACEHOLDER]
@@ -10,13 +10,15 @@ Last reviewed: [PLACEHOLDER]
 
 ## Correct vs. incorrect usage
 
-### The WFF chain
+### Causal-Affective Cascade and measurement
 
 | Incorrect | Correct | Reason |
 |-----------|---------|--------|
-| "Welfare outcome: barren cage" | "Circumstance: barren cage" | A cage is a circumstance, not a welfare outcome |
-| "Welfare metric: lesion score" | "Welfare indicator: lesion score" | Lesion scores are proxies, not affective metrics |
-| "Pain from bone fracture is a biological consequence" | "Bone fracture is a biological consequence; pain is an affective experience" | Pain is affective, not biological |
+| "Welfare outcome: barren cage" | "Circumstance: barren cage" | A cage is a Circumstance, not a welfare outcome |
+| "Welfare metric: lesion score" | "Welfare indicator: lesion score" | Lesion scores are evidence about Biological Consequences, not Welfare Metrics |
+| "Pain from bone fracture is a biological consequence" | "Bone fracture is a Biological Consequence; Pain is an Affective Experience" | Distinguish the biological condition from what is felt |
+| "The causal chain ends in Welfare Metrics" | "The Causal-Affective Cascade ends in Affective Experiences; Welfare Metrics are constructed through quantification and accounting" | Metric construction is not biological causation |
+| "Module III calculates population welfare per product" | "Module III estimates category-specific episode-level Cumulative Pain or Cumulative Pleasure; Module IV provides epidemiological parameters, and Module V integrates them with Module I inputs" | Population scaling and reference-denominator accounting belong to later modules |
 
 ---
 

@@ -39,9 +39,11 @@ labels: ["proposed-canon-change", "needs-scientific-review"]
 
 <!-- What is uncertain, contested, or provisional about this proposal? -->
 
-## Impact on the WFF analytical chain
+## Impact on the WFF Analytical Architecture and Causal-Affective Cascade
 
-<!-- Does this affect the WFF chain levels (Circumstances → Biological
-     Consequences → Affective Experiences → Welfare Metrics), module
-     boundaries, intensity categories, welfare indicators, or welfare
-     metrics? Explain. -->
+<!-- Does this affect the Causal-Affective Cascade (Circumstances →
+     Biological Consequences → Affective Experiences), the separate
+     Affective Quantification transformation (Module III), epidemiological
+     parameters (Module IV), integration and accounting (Module V), module
+     boundaries, intensity categories, Welfare Indicators, or Welfare
+     Metrics? Explain. Do not treat measurement as biological causation. -->

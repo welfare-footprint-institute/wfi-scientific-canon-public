@@ -108,8 +108,8 @@ entries:
     wff_modules: []
     tags: [manifest, metadata, structure]
     recommended_use: >
-      Read for the authoritative public-mirror framing, the canonical chain,
-      the module list, and the primary citation. The manifest is the existing
+      Read for the authoritative public-mirror framing, the analytical
+      architecture and Causal-Affective Cascade, the module list, and the primary citation. The manifest is the existing
       repository descriptor; this index is the AI-connector discovery layer.
 
   - id: citation
@@ -139,6 +139,22 @@ entries:
     recommended_use: >
       Read to understand the terms under which this public canon may be used and
       redistributed.
+
+  - id: analytical_architecture
+    path: canon/analytical_architecture.md
+    title: WFF Analytical Architecture
+    role: canon_architecture
+    status: draft_for_scientific_review
+    exposure_level: public_default
+    ai_accessible: true
+    mime_type: text/markdown
+    wff_modules: []
+    tags: [architecture, causal_affective_cascade, modules, canon]
+    recommended_use: >
+      Read before giving any high-level description of the WFF. It distinguishes
+      the complete modular Analytical Architecture from the three-level
+      Causal-Affective Cascade. Status is draft for scientific review; present
+      as draft canon, not settled doctrine.
 
   - id: canon_principles
     path: canon/principles.md
@@ -284,6 +300,20 @@ entries:
       Use as the machine-readable source of canonical WFF terms. Human-readable
       context lives in the terminology entry.
 
+  - id: wff_architecture
+    path: glossary/wff_architecture.yaml
+    title: WFF Analytical Architecture (machine-readable)
+    role: glossary
+    status: draft_for_scientific_review
+    exposure_level: public_default
+    ai_accessible: true
+    mime_type: text/yaml
+    wff_modules: []
+    tags: [architecture, glossary, machine_readable]
+    recommended_use: >
+      Use as the machine-readable companion to the human-readable analytical
+      architecture entry. The human-readable canon text remains authoritative.
+
   - id: deprecated_terms
     path: glossary/deprecated_terms.yaml
     title: Deprecated Terms (machine-readable)
@@ -338,9 +368,10 @@ entries:
     wff_modules: ["III"]
     tags: [module, affective_experiences, quantification]
     recommended_use: >
-      Read for the Module III specification (Affective Experiences). This is the
-      step where the WFF chain contacts the morally relevant quantity. Status is
-      scaffold for scientific review.
+      Read for the Module III specification (Affective Quantification). This module
+      turns inferred Affective Experiences into episode-level Cumulative Pain and
+      Cumulative Pleasure; it is a measurement transformation, not another causal
+      level. Status is scaffold for scientific review.
 
   - id: module_iv
     path: modules/iv_epidemiological_review.md
@@ -452,6 +483,7 @@ bundles:
       - readme
       - ai_use
       - canon_map
+      - analytical_architecture
       - readme_for_agents
       - manifest
 
@@ -459,6 +491,7 @@ bundles:
     title: Core WFF methodology
     description: Core principles, evidence and uncertainty guidance, terminology, intensity categories, visualization conventions, and module specifications.
     entry_ids:
+      - analytical_architecture
       - canon_principles
       - terminology
       - pain_intensity_categories
@@ -482,6 +515,7 @@ bundles:
     entry_ids:
       - terminology
       - wff_terms
+      - wff_architecture
       - deprecated_terms
 
   - id: modules

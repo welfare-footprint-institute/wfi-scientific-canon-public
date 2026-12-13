@@ -15,14 +15,18 @@ Last reviewed: [PLACEHOLDER]
 |--------|------------------|
 | I — Zootechnical Description | Litter type, stocking density, ventilation, litter management practices |
 | II — Veterinary Inventory | Footpad dermatitis as a biological consequence; severity grading scale |
-| III — Affective Quantification | Pain intensity category per lesion grade; estimated duration; valence (negative) |
-| IV — Epidemiological Review | Prevalence of each lesion grade in the target production system |
-| V — Econometric Calculation | Cumulative Pain from footpad dermatitis, by intensity category, per production cycle |
-| VI — Expression and Notation | Welfare footprint expression for footpad dermatitis contribution |
+| III — Affective Quantification | Evidence-based intensity-category probabilities and segment durations for Pain associated with the lesion; episode-level Cumulative Pain, disaggregated by category |
+| IV — Epidemiological Review | Prevalence of relevant lesion grades, occurrence and Affective Episode Rate where applicable, within the Target Population |
+| V — Econometric Calculation | Integration of episode-level Cumulative Pain with Module IV population parameters and Module I accounting and denominator inputs, retaining category disaggregation |
+| VI — Expression and Notation | Welfare Footprint expression for the footpad-dermatitis contribution, with explicit scope and reference denominator |
 
-**Key boundary to note:** The lesion grade (Module II) is a biological consequence.
-The pain intensity category (Module III) is the affective experience. These are
-different quantities requiring different evidence and different module placement.
+**Key boundary to note:** Footpad dermatitis is a Biological Consequence; its
+lesion grade is a clinical severity indicator. The associated Pain is an inferred
+Affective Experience, whose intensity-category probabilities and segment
+durations are estimated in Module III. Module IV supplies epidemiological
+parameters, and Module V performs population and reference-denominator
+accounting. Constructing these estimates is not a further biological causal
+step after Affective Experiences.
 
 ---
 

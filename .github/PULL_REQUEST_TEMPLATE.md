@@ -5,7 +5,13 @@ template. See CONTRIBUTING.md for scope and review requirements.
 
 ## Summary
 
-<!-- Briefly describe what this pull request changes and why. -->
+<!--
+Write this as a stand-alone human review document. A reviewer should understand
+the problem, the proposed change, any new concepts, the main examples or
+implications, what remains unresolved, and what review is requested without
+needing the originating chat or commit history. Introduce concepts before
+using them and organize conceptually rather than chronologically.
+-->
 
 ## Type of change
 

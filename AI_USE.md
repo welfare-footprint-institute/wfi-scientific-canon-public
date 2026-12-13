@@ -27,12 +27,13 @@ be respected, not treated as settled methodology.
 
 - Retrieving and quoting WFF definitions, terminology, and module roles
   **as written**, with citation back to the relevant file.
-- Explaining the WFF analytical chain and the relationships between modules.
+- Explaining the WFF Analytical Architecture, the Causal-Affective Cascade, and
+  the relationships between modules.
 - Helping users navigate the canon (see `CANON_MAP.md`).
 - Distinguishing reviewed canon from draft, provisional, deprecated, or
   open-question content, and surfacing those status markers to users.
-- Pointing to the primary methodological citation and the source registry
-  rather than improvising bibliographic detail.
+- Pointing to the primary methodological citation and the source registry rather
+  than improvising bibliographic detail.
 
 ---
 
@@ -44,6 +45,10 @@ be respected, not treated as settled methodology.
   assumptions.
 - **Do not** alter or paraphrase scientific definitions, intensity categories,
   or module relationships in ways that change their meaning.
+- **Do not** describe the complete WFF as merely a method for translating living
+  conditions into felt experiences.
+- **Do not** call the transition from Affective Experiences to Welfare Metrics a
+  biological causal effect.
 - **Do not** imply institutional moral verdicts on behalf of WFI. WFI provides
   quantitative welfare metrics and explicit assumptions; it does not issue moral
   rulings.
@@ -53,10 +58,39 @@ be respected, not treated as settled methodology.
 
 ---
 
-## The WFF analytical chain
+## The WFF Analytical Architecture
 
-Every WFI welfare assessment follows this causal chain. The four levels are
-distinct and must never be conflated, reordered, or collapsed:
+The WFF is a modular quantitative framework. A complete high-level explanation
+must preserve the following functions:
+
+1. **Define and bound** the Species, Systems, Life-Fates, Life-Phases,
+   populations, Analytical Boundaries, and candidate reference denominators.
+2. **Map causal-affective pathways** from Circumstances to Biological
+   Consequences and candidate Affective Experiences.
+3. **Characterize and quantify episodes** through temporal segmentation,
+   duration ranges, and probability distributions across intensity categories.
+4. **Scale and account** through Prevalence, Occurrence, Affective Episode Rate,
+   population denominators, Life-Fate Accounting, and explicit reference
+   denominators.
+5. **Express, qualify, and trace** Cumulative Pain and Cumulative Pleasure with
+   Scope Qualifiers, assumptions, uncertainty, provenance, and Traceability.
+6. **Compare across species, when required**, through explicit, provisional
+   Module Ψ assumptions expressed in Module VI.
+
+The six core modules have a useful numerical and pedagogical order, but their
+information dependencies are branching and convergent. Module I supplies inputs
+to several later modules; Modules III and IV can proceed partly in parallel; and
+Modules I, III, and IV converge in Module V.
+
+See `canon/analytical_architecture.md` before giving a high-level description of
+the framework.
+
+---
+
+## The Causal-Affective Cascade
+
+Within the broader architecture, the WFF preserves this causal and evidential
+decomposition:
 
 ```text
 Circumstances
@@ -64,15 +98,41 @@ Circumstances
 Biological Consequences
     ↓
 Affective Experiences       ← welfare assessment centres here
-    ↓
-Welfare Metrics
 ```
 
+These three levels are distinct and must never be conflated, reordered, or
+collapsed.
+
 **Affective Experiences are the centre of welfare assessment.** Circumstances
-and Biological Consequences matter only to the extent that they influence felt
-Affective Experiences. Welfare Metrics express those experiences in standardized
-quantitative form; they are downstream of the affective level, not a substitute
-for it.
+and Biological Consequences matter because they support inference about felt
+Affective Experiences.
+
+The Causal-Affective Cascade is not a complete representation of the WFF. Do not
+append Welfare Metrics to it and call the whole sequence causal.
+
+---
+
+## Affective Quantification is a measurement transformation
+
+Welfare Metrics are quantitative constructs applied to inferred Affective
+Experiences. For each temporal segment, the estimated duration is combined with
+the probability assigned to each intensity category. These products are summed
+within each category to produce episode-level Cumulative Pain or Cumulative
+Pleasure.
+
+This operation does **not** assign numerical weights to the intensity categories.
+It is performed separately for every category, preserving the disaggregated
+vector.
+
+Episode-level estimates are then paired with Module IV population parameters
+and Module I accounting inputs in Module V. AI systems must keep the following
+distinctions explicit:
+
+- intensity probability in Module III ≠ Prevalence in Module IV;
+- episode-level impact ≠ population burden;
+- population accounting ≠ Productivity Metrics;
+- Welfare Metric construction ≠ biological causation; and
+- pedagogical module order ≠ one strictly linear dependency pipeline.
 
 ---
 
@@ -81,8 +141,8 @@ for it.
 These are distinct and must not be equated:
 
 - A **Welfare Indicator** is a discernible trait, signal, or condition that is
-  correlated with an individual's Affective Experience. Indicators are *evidence*
-  used to inform inferences about welfare.
+  correlated with an individual's Affective Experience. Indicators are
+  *evidence* used to inform inferences about welfare.
 - A **Welfare Metric** is a standardized quantitative construct used to evaluate
   and compare welfare. In the WFF, the primary Welfare Metrics are Cumulative
   Pain and Cumulative Pleasure.
@@ -118,6 +178,40 @@ must be preserved and presented alongside it.
 
 ---
 
+## Architecture is graph-like, not a simple conveyor belt
+
+When explaining module relationships, preserve these principal dependencies:
+
+- Module I → Module II: Circumstances, Species-Specific Needs, Life-Fates, and
+  Life-Phases;
+- Module I → Module IV: Target Population, Life-Fate, Life-Phase, geography, and
+  timeframe definitions;
+- Module I → Module V: population accounting, mortality and losses,
+  Productivity Metrics, candidate denominators, and Analytical Boundaries;
+- Module II → Module III: Biological Consequences and candidate Affective
+  Experiences;
+- Module II → Module IV: Biological Consequences and candidate Affective
+  Experiences requiring epidemiological review;
+- Modules III + IV + I → Module V: episode-level metrics, population scaling,
+  Life-Fate Accounting, and denominator inputs;
+- Module V → Module VI: species-internal Welfare Footprint estimates; and
+- Module Ψ → Module VI: optional, explicit interspecific assumption sets.
+
+Do not force every arrow into a single I → II → III → IV → V → VI conveyor belt.
+The numerical order remains useful for teaching and navigation.
+
+---
+
+## Feedback and reciprocal effects
+
+The Causal-Affective Cascade is an analytical decomposition, not an exhaustive
+acyclic model of living organisms. Prior Affective Experiences may change
+behaviour, physiology, vulnerability, future Circumstances, and later
+Biological Consequences. AI systems may represent material feedback loops, but
+must still preserve the distinctions among the three levels.
+
+---
+
 ## Sources are evidence inputs, not automatic canon
 
 Entries in the source registry are **evidence inputs**. A source is not canon
@@ -129,9 +223,9 @@ as settled methodology, and must not silently merge source content into canon.
 ## Placeholders and open questions
 
 Placeholders (e.g. `[PLACEHOLDER]`) and open questions are **unresolved by
-design**. AI systems must not fill, resolve, or invent content for them, and
-must not present them as if they were settled. If asked, identify them clearly
-as open and defer to human scientific review.
+design**. AI systems must not fill, resolve, or invent content for them, and must
+not present them as if they were settled. If asked, identify them clearly as
+open and defer to human scientific review.
 
 ---
 
@@ -164,16 +258,20 @@ mention it in passing without creating an auditable tracker entry.
 
 ## Recommended AI workflow
 
-1. **Orient.** Start from `CANON_MAP.md` to find the relevant files and reading
-   order.
+1. **Orient.** Start from `CANON_MAP.md` and
+   `canon/analytical_architecture.md` to identify the relevant files and
+   relationships.
 2. **Read before answering.** Retrieve the actual canon text rather than relying
    on prior knowledge of WFF terminology.
 3. **Respect status markers.** Check whether content is draft, provisional,
    deprecated, or an open question, and surface that to the user.
-4. **Preserve structure.** Keep the analytical chain intact and keep Cumulative
-   Pain and Cumulative Pleasure disaggregated by valence and intensity category.
-5. **Cite.** Reference the specific canon file and the primary methodological
+4. **Preserve architecture.** Distinguish the complete modular architecture from
+   the Causal-Affective Cascade, and do not call Welfare Metric construction a
+   causal biological step.
+5. **Preserve disaggregation.** Keep Cumulative Pain and Cumulative Pleasure
+   disaggregated by valence and intensity category.
+6. **Cite.** Reference the specific canon file and the primary methodological
    citation in `sources/citation_policy.md`.
-6. **Defer on gaps and conflicts.** For missing values, open questions, or
+7. **Defer on gaps and conflicts.** For missing values, open questions, or
    source/canon conflicts, stop and route to human scientific review rather than
    inventing or resolving content.

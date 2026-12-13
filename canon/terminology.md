@@ -9,11 +9,11 @@
 **Deprecated terms:** `glossary/deprecated_terms.yaml`  
 **Source registry:** `sources/source_registry.yaml`
 
-This file defines core Welfare Footprint Framework (WFF) terms for human readers. Terms are grouped by conceptual role and by analytical module. The definitions are intended to preserve the WFF analytical chain:
+This file defines core Welfare Footprint Framework (WFF) terms for human readers. Terms are grouped by conceptual role and by analytical module. Within the wider WFF Analytical Architecture, the **Causal-Affective Cascade** is:
 
-`Circumstances → Biological Consequences → Affective Experiences → Welfare Metrics`
+`Circumstances → Biological Consequences → Affective Experiences`
 
-These levels are distinct and must not be conflated. Circumstances describe the internal and external conditions animals face; Biological Consequences describe organism-level physiological, anatomical, neurological, perceptual, or cognitive changes; Affective Experiences describe consciously felt states; Welfare Metrics express cumulative welfare impacts in standardized quantitative form.
+The cascade distinguishes conditions animals face, the organism-level physical, physiological, neurological, perceptual, or cognitive changes that may result, and consciously felt experiences. It is a causal and evidential decomposition, not the complete framework. **Affective Quantification** (Module III) uses evidence about Affective Experiences to estimate episode-level Cumulative Pain and Cumulative Pleasure, separately by intensity category. Module IV supplies epidemiological parameters; Module V integrates Module III estimates with Module IV parameters and Module I accounting and reference-denominator inputs; Module VI governs the expression of the resulting estimates. These measurement and accounting operations are not additional biological causal steps. See `canon/analytical_architecture.md`.
 
 **Citation convention:** This file uses source IDs from `sources/source_registry.yaml`, not full bibliographic citations. Full citations should remain in the source registry. When a source is not yet registered, the term should be marked as requiring source-registry update before final merge.
 
@@ -43,7 +43,7 @@ The framework comprises six core analytical modules and one optional interspecif
 6. Module VI — Welfare Footprint Expression and Notation
 7. Module Ψ — Interspecific Scaling / Interspecific Affect
 
-Across all analyses, the WFF preserves the causal chain `Circumstances → Biological Consequences → Affective Experiences → Welfare Metrics`, distinguishing the conditions animals face, the biological or perceptual consequences those conditions produce, the consciously felt states that result, and the standardized metrics used to express their cumulative welfare impact.
+Across all analyses, the WFF preserves the **Causal-Affective Cascade** `Circumstances → Biological Consequences → Affective Experiences` as one component of its wider, branching and convergent **WFF Analytical Architecture**. Welfare Metrics are quantitative constructs derived through affective estimation and subsequent epidemiological and accounting work; they are not a fourth biological causal level. The canonical definitions and principal module dependencies are specified in `canon/analytical_architecture.md`.
 
 ### Welfare Footprint
 
@@ -105,11 +105,9 @@ The preservation of the full analytical pathway linking a Welfare Footprint esti
 
 Traceability requires that estimates remain linked, in auditable form, to their underlying Species, System or Production System, Life-Fates, Life-Phases, Circumstances, Biological Consequences, Affective Experiences, Target Populations, prevalence estimates, occurrence estimates, Affective Episode Rates, intensity estimates, duration estimates, Productivity Metrics, accounting procedures, allocation assumptions, standardization denominators, and uncertainty ranges.
 
-In digital implementations, such as the Welfare Footprint Atlas, Traceability should be treated as a core design principle. The system should preserve the chain:
+In digital implementations, such as the Welfare Footprint Atlas, Traceability should preserve the relationships among Circumstances, Biological Consequences, inferred Affective Experiences, episode-level Affective Quantification, epidemiological parameters, Life-Fate Accounting, reference-denominator calculations, and reported Welfare Metrics.
 
-`Circumstances → Biological Consequences → Affective Experiences → Affective Quantification → Epidemiological Estimates → Econometric Calculation → Welfare Footprint Expression`
-
-while allowing each final estimate to be decomposed back into its component assumptions, evidence sources, and calculation steps.
+These form a branching and convergent analytical network rather than a single linear sequence. Modules III and IV may proceed partly in parallel, while inputs from Modules I, III, and IV converge in Module V. Each final estimate should remain decomposable into its underlying evidence, sources, assumptions, parameters, calculations, and Analytical Boundaries. See `canon/analytical_architecture.md`.
 
 ### Provenance
 
@@ -185,7 +183,7 @@ Productivity Metrics are commercial output-denominator variables, such as eggs p
 
 ### Processogram
 
-A spatiotemporal process diagram that conveys a time-ordered description of the typical life stages, production phases, and welfare-relevant Circumstances experienced by a Life-Fate within a System or Production System. In a Processogram, spatial components are represented, where possible, in realistic proportion to real-life conditions and arranged along a horizontal time axis representing the passage of time.
+A spatiotemporal process diagram that conveys a time-ordered description of the typical Life-Phases and welfare-relevant Circumstances experienced by a Life-Fate within a System or Production System. In a Processogram, spatial components are represented, where possible, in realistic proportion to real-life conditions and arranged along a horizontal time axis representing the passage of time.
 
 **Source-registry note:** The Processogram source should be added to `sources/source_registry.yaml` before this term is treated as fully source-resolved.
 
@@ -301,7 +299,13 @@ The formal scientific definition of Pain may be given separately when needed, bu
 
 ### Pain Intensity
 
-The estimated degree of unpleasantness, aversiveness, disruption, or attention capture experienced by an individual at a given point or time segment within a negative Affective Experience. Pain Intensity is not inferred directly from the magnitude of the physical stimulus or Biological Consequence; it is a hypothesis about the subjective severity of the felt experience, informed by behavioral, physiological, neurological, pharmacological, anatomical, evolutionary, and other relevant evidence.
+The felt strength of the negative experience to the animal (how bad it feels) at a given point or time segment within a negative Affective Experience.
+
+Felt strength is not directly observable and is always inferred; it is not read directly from the magnitude of the physical stimulus or Biological Consequence. Each category below is a competing hypothesis about it. Disruption, attention capture, and behavioral, physiological, neurological, pharmacological, anatomical, evolutionary, and other relevant indicators are evidence that supports, opposes, or fails to distinguish among these hypotheses; they are not part of what intensity is.
+
+Using them as evidence rests on a stated assumption: that felt intensity rises with the priority a state takes over competing demands. Agreement between the evidence and a category's description makes that category more plausible; it does not independently confirm what the animal feels. Uncertainty among the categories is expressed as a probability distribution (see Pain-Track).
+
+Closely related indicators, such as two measures of the same disruption, must not be counted as independent evidence. The category descriptions and examples in `canon/intensity_categories_pain.md` are typical descriptions and anchors of each level of felt strength, not defining criteria.
 
 The WFF Pain intensity categories, in canonical order, are:
 
@@ -313,7 +317,7 @@ The WFF Pain intensity categories, in canonical order, are:
 
 The four active negative intensity categories are: **Annoying → Hurtful → Disabling → Excruciating**. **No Pain** denotes periods in which no Pain is hypothesized to be experienced.
 
-Full operational definitions of the Pain intensity categories are maintained in `canon/intensity_categories_pain.md`. PR #3 confirms category names and ordering only; full operational definitions will be populated in Phase 1.4.
+Typical descriptions and anchors for each Pain intensity category are maintained in `canon/intensity_categories_pain.md`.
 
 **Source basis for Pain intensity categories:** `wfi-pain-intensities`.
 
@@ -323,19 +327,19 @@ A notation method for describing a negative Affective Experience according to it
 
 ### Cumulative Pain
 
-The total estimated time an individual or population spends in negative Affective States of varying intensities over a period of interest. Cumulative Pain is calculated by estimating the duration of each time segment, assigning probabilities or estimates to each Pain Intensity category, and summing time spent within each category across segments.
+The estimated time an individual or population spends in negative Affective States in each Pain Intensity category over a period of interest. Cumulative Pain is calculated by estimating the duration of each time segment, assigning probabilities or estimates to each Pain Intensity category, and summing time spent within each category across segments.
 
-Cumulative Pain is maintained as a disaggregated metric: time spent in Annoying, Hurtful, Disabling, and Excruciating Pain is reported separately unless an additional analytical layer explicitly applies weighting or transformation assumptions.
+Cumulative Pain is maintained as a disaggregated metric: time spent in Annoying, Hurtful, Disabling, and Excruciating Pain is reported separately. Any weighting or other transformation across these categories is an external downstream transformation, not a primary WFF output, and must be clearly labelled as such, with its assumptions stated explicitly.
 
 ### Pleasure
 
 In the WFF, **Pleasure** refers to any felt positive affective state: any consciously experienced state that feels good. Pleasure includes physical and psychological positive experiences, such as comfort, relief, satiety, Satisfaction, Joy, Euphoria, play-related Pleasure, affiliative Pleasure, exploratory Pleasure, and Pleasure from preferred food, grooming, or other rewarding experiences.
 
-**Critical rule:** Pain and Pleasure are not assumed to sit on a simple common scale and are not automatically netted against each other in the WFF. Any attempt to aggregate or trade off Cumulative Pain and Cumulative Pleasure would require explicit additional assumptions and should not be treated as part of the baseline metric.
+**Critical rule:** Pain and Pleasure are not assumed to sit on a simple common scale and are not automatically netted against each other in the WFF. Any attempt to aggregate or trade off Cumulative Pain and Cumulative Pleasure would require explicit additional assumptions; it is an external downstream transformation, not a primary WFF output, and must be clearly labelled as such.
 
 ### Pleasure Intensity
 
-The estimated degree of pleasantness, reward, engagement, or attention capture experienced by an individual at a given point or time segment within a positive Affective Experience. Pleasure Intensity categories are defined primarily by the degree of engagement with the positive experience and the extent to which the experience occupies attention or motivates continued interaction.
+The felt strength of the positive experience to the animal (how good it feels) at a given point or time segment within a positive Affective Experience. It is inferred in the same way as Pain Intensity (see that entry), with the categories below as the competing hypotheses and the descriptions in `canon/intensity_categories_pleasure.md` as typical descriptions and anchors, not defining criteria. On the Pleasure side, the main evidence is the degree of engagement with the experience and the extent to which it occupies attention, on the corresponding assumption that felt strength rises with engagement. Engagement and motivation to obtain or continue an experience show how much the animal wants it; wanting is typically evidence of how good the experience feels, but imperfectly, and strong wanting can occur without strong Pleasure. Estimates therefore also need evidence of liking (the Pleasure itself), such as behaviour during consumption or later preference for where it occurred.
 
 The WFF Pleasure intensity categories, in canonical order, are:
 
@@ -347,11 +351,11 @@ The WFF Pleasure intensity categories, in canonical order, are:
 
 The four active positive intensity categories are: **Satisfaction → Joy → Euphoria → Bliss**. **No Pleasure** denotes periods in which no Pleasure is hypothesized to be experienced.
 
-Full operational definitions of the Pleasure intensity categories are maintained in `canon/intensity_categories_pleasure.md`. PR #3 confirms category names and ordering only; full operational definitions will be populated in Phase 1.4.
+Typical descriptions and anchors for each Pleasure intensity category are maintained in `canon/intensity_categories_pleasure.md`.
 
 **Source basis for Pleasure intensity categories:** `wfi-positive-welfare-2024`.
 
-**Valence rule:** Pain and Pleasure intensity categories are valence-specific and must not be treated as opposite points on a single common scale. Cumulative Pain and Cumulative Pleasure remain disaggregated by intensity category and are not netted against each other. See also the Cumulative Pain, Cumulative Pleasure, and Cumulative Affect entries.
+**Valence rule:** Pain and Pleasure intensity categories are valence-specific. Whether they are symmetrical (for example, whether the highest Pain category is equal in strength to, and the opposite of, the highest Pleasure category) is an open question: the WFF neither assumes nor denies it. In the baseline WFF they are therefore not treated as opposite points on one common scale, and Cumulative Pain and Cumulative Pleasure remain disaggregated by intensity category and are not netted against each other. See also the Cumulative Pain, Cumulative Pleasure, and Cumulative Affect entries.
 
 ### Pleasure-Track
 
@@ -359,9 +363,9 @@ A notation method for describing a positive Affective Experience according to it
 
 ### Cumulative Pleasure
 
-The total estimated time an individual or population spends in positive Affective States of varying intensities over a period of interest. Cumulative Pleasure is calculated by estimating the duration of each time segment, assigning probabilities or estimates to each Pleasure Intensity category, and summing time spent within each category across segments.
+The estimated time an individual or population spends in positive Affective States in each Pleasure Intensity category over a period of interest. Cumulative Pleasure is calculated by estimating the duration of each time segment, assigning probabilities or estimates to each Pleasure Intensity category, and summing time spent within each category across segments.
 
-Cumulative Pleasure is maintained as a disaggregated metric: time spent in Satisfaction, Joy, Euphoria, and Bliss is reported separately unless an additional analytical layer explicitly applies weighting or transformation assumptions.
+Cumulative Pleasure is maintained as a disaggregated metric: time spent in Satisfaction, Joy, Euphoria, and Bliss is reported separately. Any weighting or other transformation across these categories is an external downstream transformation, not a primary WFF output, and must be clearly labelled as such, with its assumptions stated explicitly.
 
 ### Cumulative Affect
 
@@ -415,7 +419,7 @@ The Average Population Member construct allows welfare burdens to be compared ac
 
 The WFF module in which cumulative affective estimates are related to the productive, population, temporal, or decision-relevant units required by the assessment. In product-focused analyses, this module uses Productivity Metrics recorded in Module I, such as kilograms of meat, liters of milk, number or mass of eggs, carcass yield, or other product outputs over a defined production period, to express Cumulative Pain and Cumulative Pleasure per unit of product.
 
-Econometric Calculation may involve accounting across multiple Life-Fates, Life-Phases, population groups, and Affective Experiences. This accounting must preserve disaggregation by valence and intensity category: Cumulative Pain and Cumulative Pleasure are not netted against each other, and time in different intensity categories is not collapsed into a single weighted score unless an explicit additional weighting or transformation assumption is introduced.
+Econometric Calculation may involve accounting across multiple Life-Fates, Life-Phases, population groups, and Affective Experiences. This accounting must preserve disaggregation by valence and intensity category: Cumulative Pain and Cumulative Pleasure are not netted against each other, and time in different intensity categories is not collapsed into a single weighted score. Any such netting, weighting, or collapse is an external downstream transformation, not a Module V primary output, and must be clearly labelled as such, with its assumptions stated explicitly.
 
 In this context, “econometric” refers broadly to the quantitative linking of welfare estimates to system outputs, population units, time periods, or decision-relevant denominators. It does not necessarily imply monetary valuation, willingness-to-pay estimates, or economic preference modelling.
 

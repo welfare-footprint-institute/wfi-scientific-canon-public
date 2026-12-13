@@ -35,6 +35,27 @@ Within WFF, Module Ψ provides assumption sets and evidential profiles that
 may later be used in Module VI when cross-species comparisons are attempted.
 These assumptions must remain explicit, provisional, and scenario-based.
 
+### Affective Ceiling Approach (provisional)
+
+The **Affective Ceiling Approach** is a specific provisional method within
+Module Ψ for estimating the highest plausible intensity of Pain or Pleasure
+available to a specified species or taxon under stated evidence and
+assumptions. It synthesizes relevant neurobiological, behavioural, cognitive,
+pharmacological, evolutionary, ecological, and environmental evidence;
+considers competing explanations and disconfirming evidence; and reports
+bounded conclusions with explicit confidence, uncertainty, and evidence gaps.
+
+An affective ceiling concerns potential intensity. It does not estimate the
+intensity ordinarily experienced, duration, prevalence, population burden,
+sentience probability, moral weight, or a complete account of affective
+capacity. It must not be treated as a species ranking or a settled
+interspecific conversion factor.
+
+The approach is platform-independent. Human researchers can apply it directly,
+and different tools may support parts of the workflow. AI-generated dossiers
+remain draft scientific arguments: sources, interpretations, assumptions, and
+conclusions require human checking, discussion, oversight, and final judgment.
+
 ---
 
 ## Non-goals
@@ -232,12 +253,6 @@ assumptions declared.
   unexplained scalar adjustment.
 - Using interspecific assumptions without preserving the original
   species-internal estimates alongside.
-
----
-
-## Related tools
-
-[PLACEHOLDER]
 
 ---
 

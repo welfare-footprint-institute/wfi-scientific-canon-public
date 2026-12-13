@@ -14,11 +14,11 @@
 
 ## 1. Conceptual overview
 
-This file provides the operational definitions of the WFF Pain intensity categories. It complements `canon/terminology.md`, which establishes the surrounding terms (Pain, Pain Intensity, Affective State, Pain-Track, Cumulative Pain) but defers the full per-category definitions to this file.
+This file provides the operational descriptions (typical descriptions and anchors) of the WFF Pain intensity categories. It complements `canon/terminology.md`, which establishes the surrounding terms (Pain, Pain Intensity, Affective State, Pain-Track, Cumulative Pain) but defers the full per-category definitions to this file.
 
 In the WFF, **Pain** is used as the umbrella term for any felt negative affective state, whether of physical origin (e.g., injury, hunger, heat stress) or psychological origin (e.g., fear, anxiety, frustration). The capitalized form distinguishes this technical usage from the everyday sense of the word.
 
-**Pain Intensity** denotes the subjective degree of unpleasantness, aversiveness, disruption, or attention capture experienced by an individual. It is **not** inferred directly from the magnitude of a physical stimulus or the severity of an underlying Biological Consequence; it is a hypothesis about the felt severity of the experience itself.
+**Pain Intensity** is the felt strength of the negative experience to the animal, as defined in `canon/terminology.md`, which also sets out how it is inferred and why the category descriptions below are typical descriptions and anchors rather than defining criteria. It is **not** inferred directly from the magnitude of a physical stimulus or the severity of an underlying Biological Consequence; each intensity category is a hypothesis about the felt strength of the experience itself.
 
 Pain intensity categories are **assigned to temporal segments or episodes within an Affective Experience, not globally to an animal, a condition, or a Biological Consequence**. The same condition may give rise to different intensities at different segments of its temporal course, in different individuals, or under different modulating circumstances.
 
@@ -28,7 +28,7 @@ Pain intensity categories are **hypotheses about affective experience inferred f
 
 ## 2. Methodological principles
 
-The following principles govern the use of Pain intensity categories throughout the WFF and apply to every per-category definition below.
+The following principles govern the use of Pain intensity categories throughout the WFF and apply to every per-category description below.
 
 1. **Subjective, not stimulus-based.** Intensity refers to the felt experience, not to the magnitude of the stimulus or the severity of the underlying Biological Consequence.
 2. **Segment-level, not global.** Categories are assigned to temporal segments of Affective Experiences. An individual is not classified as "an Annoying Pain animal"; a segment of an Affective Experience is classified as Annoying Pain.
@@ -38,10 +38,11 @@ The following principles govern the use of Pain intensity categories throughout 
 
    This approach is consistent with the WFF distinction between welfare indicators, which provide indirect evidence about affective states, and welfare metrics, which integrate such evidence into structured estimates of time spent in Pain or Pleasure.
 4. **Disaggregated.** Cumulative Pain remains disaggregated by intensity category. Time spent in Annoying, Hurtful, Disabling, and Excruciating Pain is reported separately. Categories are not collapsed.
-5. **No numeric weights are defined in this file.** This file does not assign numerical weights, ratios, or equivalences between intensity categories. Any such weighting belongs to optional analytical layers and must be documented with explicit assumptions where used.
-6. **No cross-category equivalence is implied.** Adjacent categories are qualitatively distinct. The category ordering reflects increasing severity but does not imply equal spacing or arithmetic relationships between adjacent levels.
+5. **No numeric weights are defined in this file.** This file does not assign numerical weights, ratios, or equivalences between intensity categories. Any such weighting is an external downstream transformation, not a primary WFF output, and must be clearly labelled as such and documented with explicit assumptions where used.
+6. **No cross-category equivalence is implied.** Adjacent categories are qualitatively distinct. The category ordering reflects increasing intensity but does not imply equal spacing or arithmetic relationships between adjacent levels.
 7. **No cross-valence comparison here.** Pain intensity categories are not compared with Pleasure intensity categories in this file. Pain and Pleasure are valence-specific and are not assumed to sit on a common scale (see `canon/terminology.md`).
 8. **Absence of overt expression is not absence of Pain.** Three constructs must remain distinct: (a) the **inferred affective intensity** of the felt experience, (b) the **functional disruption** observable in behavior and cognition, and (c) the **overt expression of Pain** through vocalizations, postures, facial expressions, or similar signals. Overt expression is one stream of evidence among many; its absence does not establish low intensity, particularly in prey species, in concealment-adapted species, in early-life stages, or in contexts where expression is suppressed.
+9. **Intensity, not endurance.** Categories describe how intense Pain feels at a given moment, not how long it can be endured; endurance varies greatly between individuals and circumstances. The **Willingness to trade** and **Tolerance** descriptors in every category below are evidence of how strongly an individual is typically motivated to avoid or end Pain at that level, not limits on how long it can last. How long Pain at a given intensity lasts, and how long it can be physiologically sustained, are separate empirical questions.
 
 ---
 
@@ -57,7 +58,7 @@ The WFF Pain intensity categories, in canonical order, are:
 
 **No Pain** is not an active negative Pain intensity category and does not contribute to Cumulative Pain totals. It denotes periods in which no negative affective state categorized as Pain is hypothesized to be experienced. It remains an explicit state within Pain-Track segmentation and temporal accounting, so that segments without Pain are represented explicitly rather than implicitly.
 
-The four active negative intensity categories, in order of increasing severity, are: **Annoying → Hurtful → Disabling → Excruciating**.
+The four active negative intensity categories, in order of increasing intensity, are: **Annoying → Hurtful → Disabling → Excruciating**.
 
 ---
 
@@ -142,25 +143,25 @@ The four active negative intensity categories, in order of increasing severity, 
 
 ## 8. Excruciating
 
-**Summary.** Extreme levels of Pain that are not normally tolerated, even for short durations.
+**Summary.** The most intense level of Pain, at which Pain takes over attention almost entirely.
 
-**Operational descriptors (from `wfi-pain-intensities`):**
+**Operational descriptors (adapted from `wfi-pain-intensities`; see §2.9):**
 
 - **Disruption of routine activities:** complete.
 - **Performance of motivated and positive behaviors:** impossible.
-- **Willingness to trade resources, work, or safety for Pain relief:** complete focus on eliminating Pain at all costs, including sacrifice of vital resources.
+- **Willingness to trade resources, work, or safety for Pain relief:** eliminating Pain typically overrides almost all other priorities, including vital resources and safety, although some individuals may still endure it for very strong reasons, such as protecting their young or peers.
 - **Pain-specific behavioral manifestations:** extreme. May include loud screaming, involuntary shaking, extreme muscle tension, or extreme restlessness.
 - **Attention to Pain — can the sensation be ignored?** No.
-- **Attention to surroundings:** attention is exclusive to Pain.
+- **Attention to surroundings:** attention is almost exclusive to Pain.
 - **Cognitively demanding tasks:** cognitive functioning collapses; the mind is consumed by the experience of Pain itself, leaving almost no room for attention to other tasks.
 - **Neurophysiological departures from baseline:** extreme.
 - **Effectiveness of Pain-relieving drugs:** anesthesia or unconsciousness may be required for relief.
-- **Tolerance:** can be willingly tolerated for only seconds.
+- **Tolerance:** can be willingly tolerated for only seconds (a measure of the drive to end the Pain, not a maximum duration; see §2.9).
 
 **Source-derived analytical criteria.** Two additional criteria are supplied by the source:
 
-1. **Conditions and events associated with extreme Pain not normally tolerated even for a few seconds.** The source gives scalding and severe burning events as examples of conditions whose intensity profile is taken to reach this level.
-2. **Manifestation of behaviors that the individual would strongly refrain from displaying under normal circumstances**, because such behaviors threaten body integrity. Examples include running into hazardous areas or exposing oneself to sources of danger (such as predators) as a result of the Pain or of attempts to alleviate it.
+1. **Conditions and events associated with extreme Pain not normally tolerated even for a few seconds** (see §2.9 for how tolerance statements are read). The source gives scalding and severe burning events as examples of conditions whose intensity profile is taken to reach this level.
+2. **Manifestation of behaviors that the individual would strongly refrain from displaying under normal circumstances**, because such behaviors threaten body integrity. Examples include running into hazardous areas or exposing oneself to sources of danger (such as predators) as a result of the Pain or of attempts to alleviate it. Such behavior is evidence about intensity, not its definition (see the Willingness descriptor above).
 
 The source also notes that **concealment of Pain is not possible** at this level. Accordingly, when expression is physically and situationally possible, overt expression of Pain is generally expected at Excruciating intensity. This does not, however, invert the inferential safeguard of §2.8: the absence of extreme overt expression must not by itself rule out Excruciating Pain, because expression may be limited by physiological collapse, restraint, paralysis, exhaustion, anesthesia, or other situational constraints. Excruciating attribution therefore remains an inferential judgment that must be made cautiously and on the basis of converging evidence.
 
@@ -186,7 +187,7 @@ The following criteria are drawn from the source's category matrix and are inten
 
 **Disabling ↔ Excruciating.**
 - Disabling: continuous distress with substantial — but not total — disruption of activity and attention; some residual cognitive and behavioral function remains.
-- Excruciating: not normally tolerated for more than seconds; behaviors that threaten body integrity may appear; cognitive functioning collapses; concealment is not possible; relief may require anesthesia or unconsciousness.
+- Excruciating: Pain takes over attention almost entirely and typically overrides almost all other priorities; behaviors that threaten body integrity may appear; cognitive functioning collapses; concealment is not possible; relief may require anesthesia or unconsciousness.
 
 ---
 
@@ -221,7 +222,7 @@ The following hex codes are the **definitive WFF visual-encoding colors** for th
 | Disabling | `#B53F2F` | burnt red |
 | Excruciating | `#7A3A5F` | dark plum / deep suffering tone |
 
-**Gradient character.** The Pain color gradient is warm, ordered from lower to higher Pain intensity. The progression Annoying → Hurtful → Disabling → Excruciating moves from muted olive/yellow through ochre into burnt red and ends in dark plum, providing a perceptually ordered visual cue for the increasing severity of negative affective states.
+**Gradient character.** The Pain color gradient is warm, ordered from lower to higher Pain intensity. The progression Annoying → Hurtful → Disabling → Excruciating moves from muted olive/yellow through ochre into burnt red and ends in dark plum, providing a perceptually ordered visual cue for the increasing intensity of Pain.
 
 **No Pain.** No Pain is not assigned a Pain-side color in this gradient. Visual representations of Pain-Tracks should render No-Pain segments in a neutral or background style (for example, an unfilled cell or a neutral gray) so that No-Pain segments remain visible in temporal accounting without being confused with active Pain intensity categories.
 
